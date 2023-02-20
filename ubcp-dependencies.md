@@ -13,3 +13,6 @@ Although not strictly required, it is recommended to have a few native MSW progr
 
 
 Of these, 'ykman' in particular is **strongly encouraged**. YubiKeys are useful, well supported by 'ubcp', and the MSW GUI for YubiKey Manager is missing significant functionality (eg. to manage resident keys). However, beware that this software can cause permanent damage if misused (particularly by generating a new PIV attestation key which otherwise persists through resets).
+
+
+If there are any other MSW dependencies, they will most likely be documented by the 'os/override/override_cygwin.sh' file.
