@@ -6,7 +6,7 @@ Begin with package_ubiquitous_bash-msw.7z . Edit and compile, or use the lean, c
 
 # Setup
 
-Download 'package_ubcp-core.7z' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
+Download ' package_ubiquitous_bash-msw.7z ' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
 
 Extract .
 
