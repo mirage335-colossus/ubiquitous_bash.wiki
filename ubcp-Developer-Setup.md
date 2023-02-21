@@ -1,6 +1,6 @@
 # Portable Script
 
-Begin with package_ubiquitous_bash-msw.7z . Edit and compile, or use the lean, compressed, or similar scripts. Configure and refresh anchor scripts to run script functions from same program (combined batch and bash script with appropriate comment characters) from either Cygwin/MSW or GNU/Unix.
+Begin with ' package_ubiquitous_bash-msw-rotten.7z ' . Edit and compile, or use the lean, compressed, or similar scripts. Configure and refresh anchor scripts to run script functions from same program (combined batch and bash script with appropriate comment characters) from either Cygwin/MSW or GNU/Unix.
 
 
 
