@@ -6,6 +6,8 @@ Begin with package_ubiquitous_bash-msw.7z . Edit and compile, or use the lean, c
 
 # Setup
 
+## Automatic
+
 Download ' package_ubiquitous_bash-msw.7z ' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
 
 Extract .
@@ -14,6 +16,14 @@ Run '_setupUbiquitous_ubcp.bat' .
 
 You should now have a usable installation at 'C:\core\infrastructure\ubcp', desktop shortcuts, etc.
 
+## Manual
+Download 'package_ubcp-core.7z' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
+
+Extract here at 'C:\core\infrastructure\ubcp'.
+
+Run '_setupUbiquitous_ubcp.bat' .
+
+You should now have a usable installation at 'C:\core\infrastructure\ubcp', desktop shortcuts, etc.
 
 
 
