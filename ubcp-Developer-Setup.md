@@ -6,9 +6,13 @@ Begin with package_ubiquitous_bash-msw.7z . Edit and compile, or use the lean, c
 
 # Setup
 
-Download 'package_ubcp-cygwinOnly.tar.xz' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
+Download 'package_ubcp-core.7z' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
 
-Extract to C:\core\infrastructure\ubcp .
+Extract .
+
+Run '_setupUbiquitous_ubcp.bat' .
+
+You should now have a usable installation at 'C:\core\infrastructure\ubcp', desktop shortcuts, etc.
 
 
 
@@ -39,3 +43,13 @@ Of these, 'ykman' in particular is **strongly encouraged**. YubiKeys are useful,
 
 
 If there are any other MSW dependencies, they will most likely be documented by the 'os/override/override_cygwin.sh' file.
+
+
+
+# Hardware Improvements
+
+Disabling Efficiency Cores and HyperThreading can improve performance ~3x.
+
+Efficiency Cores are entirely a bad idea, because as Turing proved, it is not possible to know in advance whether a program will run long enough to benefit from performance cores before actually running the program long enough to cause a delay.
+
+HyperThreading is less egregious, but still a >10% performance loss for many real-time (eg. VR Flight Sim) use cases.
