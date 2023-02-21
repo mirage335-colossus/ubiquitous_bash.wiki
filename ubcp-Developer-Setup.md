@@ -12,7 +12,7 @@ Download ' package_ubiquitous_bash-msw.7z ' from authenticated (ie. HTTPS) reput
 
 Extract .
 
-Run '_setupUbiquitous_ubcp.bat' .
+Run '_setup_ubcp.bat' .
 
 You should now have a usable installation at 'C:\core\infrastructure\ubcp', desktop shortcuts, etc.
 
@@ -21,7 +21,7 @@ Download 'package_ubcp-core.7z' from authenticated (ie. HTTPS) reputable (eg. Gi
 
 Extract here at 'C:\core\infrastructure\ubcp'.
 
-Run '_setupUbiquitous_ubcp.bat' .
+Run '_setup_ubcp.bat' .
 
 You should now have a usable installation at 'C:\core\infrastructure\ubcp', desktop shortcuts, etc.
 
