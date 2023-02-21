@@ -2,6 +2,9 @@
 
 Begin with ' package_ubiquitous_bash-msw-rotten.7z ' . Edit and compile, or use the lean, compressed, or similar scripts. Configure and refresh anchor scripts to run script functions from same program (combined batch and bash script with appropriate comment characters) from either Cygwin/MSW or GNU/Unix.
 
+An anchor script with 'ubcp' included under the '_local/ubcp' directory will ignore an installation at '`C:\core\infrastructure\ubcp`' . Otherwise, the installation an installation at '`C:\core\infrastructure\ubcp`' . This allows just the bare scripts - usually a few megabytes at most - to ship without the heavier 'ubcp' included, while also not incurring version compatibility issues for truly portable usage.
+
+
 
 
 # Setup
@@ -15,6 +18,9 @@ Extract .
 Run '`_setup_ubcp.bat`' .
 
 You should now have a usable installation at 'C:\core\infrastructure\ubcp', desktop shortcuts, etc.
+
+
+
 
 ## Manual
 Download 'package_ubcp-core.7z' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
