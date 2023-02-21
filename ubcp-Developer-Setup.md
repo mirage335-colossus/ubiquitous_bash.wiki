@@ -9,7 +9,7 @@ An anchor script with 'ubcp' included under the '_local/ubcp' directory will ign
 
 # Setup
 
-## Automatic
+## Automatic (possibly as Admin)
 
 Download ' package_ubiquitous_bash-msw.7z ' from authenticated (ie. HTTPS) reputable (eg. GitHub) source.
 
