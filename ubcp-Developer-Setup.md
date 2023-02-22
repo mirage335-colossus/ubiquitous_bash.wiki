@@ -69,3 +69,11 @@ Disabling Efficiency Cores and HyperThreading can improve performance ~3x.
 Efficiency Cores are entirely a bad idea, because as Turing proved, it is not possible to know in advance whether a program will run long enough to benefit from performance cores before actually running the program long enough to cause a delay.
 
 HyperThreading is less egregious, but still a >10% performance loss for many real-time (eg. VR Flight Sim) use cases.
+
+
+# Other
+
+## OpenSSH Beta Version
+
+As of 2023-02-21 , ssh-keygen included with 'ubcp' is able to use FIDO based nondiscoverable (the easy kind) SSH keys. If you want to keep a copy of your shim on your security key device (aka. a discoverable key) so you don't have to transfer it (eg. by another USB flash drive), then you may want to get the beta version of OpenSSH to generate these. As a bonus, ' ssh-keygen -K ' does work as expected within ubcp, so it should be possible to download these.
+https://github.com/PowerShell/Win32-OpenSSH/releases
